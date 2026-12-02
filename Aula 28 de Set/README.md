@@ -1,4 +1,4 @@
-<img width="800" height="500" alt="secante_f3" src="https://github.com/user-attachments/assets/ec2655e7-b8cf-48e3-b22b-e7549218a768" /># Aula 28 de Setembro — Atividade Prática III: Zeros de Funções
+# Aula 28 de Setembro — Atividade Prática III: Zeros de Funções
 
 Implementação e comparação de três métodos iterativos para encontrar raízes de funções (**bisseção**, **Newton** e **secante**), com animações gráficas que mostram como cada método se aproxima da raiz.
 
