@@ -1,4 +1,4 @@
-# Aula 28 de Setembro — Atividade Prática III: Zeros de Funções
+<img width="800" height="500" alt="secante_f3" src="https://github.com/user-attachments/assets/ec2655e7-b8cf-48e3-b22b-e7549218a768" /># Aula 28 de Setembro — Atividade Prática III: Zeros de Funções
 
 Implementação e comparação de três métodos iterativos para encontrar raízes de funções (**bisseção**, **Newton** e **secante**), com animações gráficas que mostram como cada método se aproxima da raiz.
 
@@ -45,18 +45,24 @@ A bisseção é a mais lenta, porém a mais previsível. Newton e secante conver
 ### Bisseção — f₁(x) = x² − 2
 O intervalo que contém a raiz é reduzido pela metade a cada iteração.
 
+<img width="800" height="500" alt="bissecao_f1" src="https://github.com/user-attachments/assets/3c18b3b3-77ae-49a8-95c9-c8e01cd1ba1f" />
+
+
 ![Animação do método da bisseção aplicado a f1](./gifs/bissecao_f1.gif)
 
 ### Newton — f₂(x) = x³ − x − 2
 Cada nova aproximação é o ponto onde a reta tangente cruza o eixo x.
 
-<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/6c24400b-ca6c-41e8-a8f8-4213528d6beb" />
+<img width="800" height="500" alt="newton_f2" src="https://github.com/user-attachments/assets/f90852d3-6502-4cde-a0bb-094f16e591d6" />
 
 
 ![Animação do método de Newton aplicado a f2](./gifs/newton_f2.gif)
 
 ### Secante — f₃(x) = e⁻ˣ − x
 A reta secante, traçada por duas aproximações anteriores, produz a próxima aproximação.
+
+<img width="800" height="500" alt="secante_f3" src="https://github.com/user-attachments/assets/0d5d026e-43d5-4d3f-b83d-390d7b58a820" />
+
 
 ![Animação do método da secante aplicado a f3](./gifs/secante_f3.gif)
 
