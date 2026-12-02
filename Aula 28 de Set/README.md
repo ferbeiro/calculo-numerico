@@ -50,6 +50,9 @@ O intervalo que contém a raiz é reduzido pela metade a cada iteração.
 ### Newton — f₂(x) = x³ − x − 2
 Cada nova aproximação é o ponto onde a reta tangente cruza o eixo x.
 
+<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/6c24400b-ca6c-41e8-a8f8-4213528d6beb" />
+
+
 ![Animação do método de Newton aplicado a f2](./gifs/newton_f2.gif)
 
 ### Secante — f₃(x) = e⁻ˣ − x
